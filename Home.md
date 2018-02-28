@@ -1,1 +1,1 @@
-[语言模板](Language Template)
+[语言模板](Language-Template)
